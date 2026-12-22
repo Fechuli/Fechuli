@@ -1,23 +1,44 @@
-# About Me:
-<h1 align="center">Hi, I'm Federico</h1>
-<h3 align="center">Creative frontend developer always seeking innovative solutions and enhancing user experiences.</h3>
+<picture>
+<source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-light.png">
+<source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
+<img src="assets/hero-light.webp" alt="Federico Fiaschi" width="100%">
+</picture>
 
+I'm a creative developer in Florence, Italy. I build 3D websites at [Backdoor Studio](https://www.backdoor-studio.com/), and small worlds, engines and tools in my own time.
 
-## 🌐 Socials:
-<a href="https://instagram.com/fechuli" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram">
-</a> 
-<a href="https://www.linkedin.com/in/federico-fiaschi-601737241/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
+## With Backdoor Studio
 
+<img src="assets/humo.webp" alt="Humo" width="100%">
 
+**<a href="https://drinkhumo.it/">Humo</a>**<br>The launch site for a drinkable umami. A 3D bottle follows you down the page, and waves of the drink wipe one scene into the next. I built it with Next.js, Three.js and GSAP.
 
+<img src="assets/orefice.webp" alt="Domenico Orefice" width="100%">
 
-# 💻 Tech Stack:
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%23FF5D01.svg?style=for-the-badge&logo=astro&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge)  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=Fechuli&theme=highcontrast&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Fechuli&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**<a href="https://www.domenicoorefice.com/">Domenico Orefice</a>**<br>A fashion designer's studio rebuilt in 3D, to walk through in the browser. Made with the studio team; I was the creative technologist.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## On my own
+
+<img src="assets/silicon-valley.webp" alt="Silicon Valley" width="100%">
+
+**Silicon Valley**<br>Every car on Earth has stopped working, and you are holding a piece of the last one that runs. A first-person, turn-based game with PS1 graphics. The first level is playable.
+
+<img src="assets/snowidy.webp" alt="Snowidy" width="100%">
+
+**Snowidy**<br>A walk to a frozen mountain lake at −30 °C, in plain Three.js. The mountain, the snow and the trees come out of simulations.
+
+<img src="assets/spektafilm.webp" alt="Spektafilm for Blender" width="100%">
+
+**Spektafilm for Blender**<br>An add-on that develops renders on real film stocks, on the GPU. Left of the line is the raw render, right is the film. Based on <a href="https://github.com/andreavolpato/spektrafilm">spektrafilm</a> by Andrea Volpato.
+
+<img src="assets/webgl-engine.webp" alt="WebGL engine" width="100%">
+
+**WebGL engine**<br>A 3D engine written from scratch, without Three.js, to study how advanced visual effects are made.
+
+The code of these projects is private.
+
+## A year of work
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="GitHub statistics" width="100%"></picture>
+
+<a href="https://www.backdoor-studio.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.svg"><img src="assets/site-light.svg" alt="Backdoor Studio" width="32%"></picture></a> <a href="https://www.linkedin.com/in/federico-fiaschi-601737241/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="32%"></picture></a> <a href="https://instagram.com/fechuli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/instagram-dark.svg"><img src="assets/instagram-light.svg" alt="Instagram" width="32%"></picture></a>
